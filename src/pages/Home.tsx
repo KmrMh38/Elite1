@@ -24,7 +24,7 @@ export default function Home({ onNavigate }: HomeProps) {
             </span>
           </h1>
           <p className="text-2xl md:text-4xl font-light mb-8 text-gray-300">
-            Compete. Dominate. Win.
+            Compete. Dominate. Mhd.
           </p>
           <p className="text-lg md:text-xl text-gray-400 mb-12">
             La plateforme ultime pour les tournois e-sport en ligne
